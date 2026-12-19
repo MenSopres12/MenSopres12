@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi everyone! 👋
+
+Call me Albert, nice to be part in this community.
+I am an Informatic Student at UPN "Veteran" Yogyakarta, Indonesia!
+I'm very interested in learning Machine Learning and DevOps and currently setting my path to MLOps!
+
+Reach me in my social media : @beh_itsdika (Instagram) or +6285601347728 (Whatsapp)
 
 <!--
 **MenSopres12/MenSopres12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
